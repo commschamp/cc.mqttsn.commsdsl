@@ -1,0 +1,6 @@
+local short_val = cc_mqttsn_local.field_MsgLengthFieldMembers_Short_value()
+if short_val ~= 0 then
+    return short_val
+end
+
+return cc_mqttsn_local.field_MsgLengthFieldMembers_LongMembers_Long_value()
