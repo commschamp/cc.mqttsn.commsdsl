@@ -44,7 +44,7 @@ option (MQTTSN_GEN_WIRESHARK "Use commsdsl2wireshark to generate wireshark proto
 # COMMSDSL2WIRESHARK_EXTRA_ARGS - Extra arguments to pass to "commsdsl2wireshark"
 
 set (MQTTSN_VERSION "3.0.8")
-set (MQTTSN_MIN_COMMSDSL_VERSION "8.1.1")
+set (MQTTSN_MIN_COMMSDSL_VERSION "8.2")
 
 if ("${CMAKE_CXX_STANDARD}" STREQUAL "")
     set(CMAKE_CXX_STANDARD 17)
@@ -97,7 +97,7 @@ if ("${MQTTSN_LATEX_WIRESHARK_DIR}" STREQUAL "")
 endif ()
 
 if ("${MQTTSN_TOOLS_QT_VER}" STREQUAL "")
-    set (MQTTSN_TOOLS_QT_VER 5)
+    set (MQTTSN_TOOLS_QT_VER 6)
 endif ()
 
 set (warn_as_error "--warn-as-err")
